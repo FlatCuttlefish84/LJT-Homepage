@@ -31,7 +31,7 @@ Research experience
 * **Research Intern**, Tencent WXG, June 2024 – September 2024
 * **Research Intern**, Shanghai AI Lab, June 2023 – December 2023
 
-I am supervised by [Professor Junxian He](https://github.com/), who leads the HKUST NLP Group and previously advised me during my undergraduate studies at SJTU. During my internships, I was advised by Zifei Shan at Tencent WXG and by Prof. Yu Cheng at Shanghai AI Lab.
+I am supervised by Professor Junxian He, who leads the HKUST NLP Group and previously advised me during my undergraduate studies at SJTU. During my internships, I was advised by Zifei Shan at Tencent WXG and by Prof. Yu Cheng at Shanghai AI Lab.
 
 Honors and awards
 ======
